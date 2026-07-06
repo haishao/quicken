@@ -1,0 +1,11 @@
+# Local configuration overrides
+portfolio_config.local.json
+
+# Exclude generated outputs
+*_cleaned.csv
+*_test_cleaned.csv
+
+# Python caches and IDE configs
+.ruff_cache/
+__pycache__/
+.DS_Store

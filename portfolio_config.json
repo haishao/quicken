@@ -1,0 +1,18 @@
+{
+  "excluded_accounts": [],
+  "duplicate_cash_parent_prefixes": [],
+  "core_list": [
+    "SPY",
+    "IVV",
+    "QQQ",
+    "VTI"
+  ],
+  "bond_list": [
+    "BND",
+    "AGG",
+    "SHY"
+  ],
+  "cash_list": [
+    "CASH"
+  ]
+}
